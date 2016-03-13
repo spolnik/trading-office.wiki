@@ -21,7 +21,7 @@ git clone https://github.com/spolnik/trading-office.git
 * `cd trading-office-eureka-server`
 * `./gradlew clean check`
 * `./gradlew bootRun`
-* you can verify if eureka server works correctly by going to [http://localhost:5000]
+* you can verify if eureka server works correctly by going to [http://localhost:5000](http://localhost:5000)
 
 ## Run Market Data Service
 
