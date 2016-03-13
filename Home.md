@@ -85,4 +85,11 @@ git clone https://github.com/spolnik/trading-office.git
 * you can verify if service works correctly by going to [http://localhost:5001/health](http://localhost:5001/health)
 * you should be able to find API-GATEWAY on eureka server [http://localhost:5000](http://localhost:5000)
 
-TODO
+## Run End To End Tests
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office`
+* remove `@Ignore` from `src/test/groovy/com/trading/LocalTradingOfficeSpecification.groovy`
+* add `@Ignore` to `src/test/groovy/com/trading/TradingOfficeSpecification.groovy` (remember about import `import spock.lang.Ignore`)
+* `./gradlew clean check`
+* if everything passed - you successfully run Trading Office on your machine
+* run mongodb client (`mongo`) - if you can find inserted confirmations (should be two) -  `db.confirmation.find()`
