@@ -18,21 +18,27 @@ git clone https://github.com/spolnik/trading-office-eureka-server.git
 git clone https://github.com/spolnik/trading-office.git
 ```
 
+## Run RabbitMq
+* open new terminal
+* run RabbitMQ on your machine (default settings)
+* Mac OS X: `/usr/local/sbin/rabbitmq-server`
+* you can verify web console on [http://localhost:15672](http://localhost:15672)
+
 ## Run Eureka Server
-* in new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-eureka-server`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:5000](http://localhost:5000)
 
 ## Run Market Data Service
-* in new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-market-data-service`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:9004/health](http://localhost:9004/health)
 * you should be able to find MARKET-DATA-SERVICE on eureka server [http://localhost:5000](http://localhost:5000)
 
 ## Run Counterparty Service
-* in new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-coutnerparty-service`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:9008/health](http://localhost:9008/health)
