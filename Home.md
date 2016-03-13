@@ -29,7 +29,7 @@ git clone https://github.com/spolnik/trading-office.git
 * `cd trading-office-market-data-service`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:9004/health](http://localhost:9004/health)
-* you should be able to find that service on eureka server ![http://localhost:5000](http://localhost:5000)
+* you should be able to find that service on eureka server [http://localhost:5000](http://localhost:5000)
 
 ## Run Counterparty Service
 
