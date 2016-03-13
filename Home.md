@@ -19,18 +19,23 @@ git clone https://github.com/spolnik/trading-office.git
 ```
 
 ## Run Eureka Server
-* go to *TRADING_OFFICE_DIRECTORY*
+* in new terminal, go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-eureka-server`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:5000](http://localhost:5000)
 
 ## Run Market Data Service
-* go to *TRADING_OFFICE_DIRECTORY*
+* in new terminal, go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-market-data-service`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:9004/health](http://localhost:9004/health)
-* you should be able to find that service on eureka server [http://localhost:5000](http://localhost:5000)
+* you should be able to find MARKET-DATA-SERVICE on eureka server [http://localhost:5000](http://localhost:5000)
 
 ## Run Counterparty Service
+* in new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office-coutnerparty-service`
+* `./gradlew bootRun`
+* you can verify if service works correctly by going to [http://localhost:9008/health](http://localhost:9008/health)
+* you should be able to find COUNTERPARTY-SERVICE on eureka server [http://localhost:5000](http://localhost:5000)
 
 TODO
