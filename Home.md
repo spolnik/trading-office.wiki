@@ -62,6 +62,12 @@ git clone https://github.com/spolnik/trading-office.git
 * `cd trading-office-allocation-enricher`
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:9000/health](http://localhost:9000/health)
-* you should be able to find ALLOCATION-MESSAGE-RECEIVER on eureka server [http://localhost:5000](http://localhost:5000)
+
+## Run Confirmation Sender
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office-confirmation-sender`
+* `./gradlew bootRun`
+* you can verify if service works correctly by going to [http://localhost:9002/health](http://localhost:9002/health)
+* you can now verify rabbitmq connections (should be 3) on web console [http://localhost:15672](http://localhost:15672)
 
 TODO
