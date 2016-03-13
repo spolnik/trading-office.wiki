@@ -18,11 +18,17 @@ git clone https://github.com/spolnik/trading-office-eureka-server.git
 git clone https://github.com/spolnik/trading-office.git
 ```
 
-## Run RabbitMq
+## Run RabbitMQ
 * open new terminal
 * run RabbitMQ on your machine (default settings)
 * Mac OS X: `/usr/local/sbin/rabbitmq-server`
 * you can verify web console on [http://localhost:15672](http://localhost:15672)
+
+## Run MongoDB
+* open new terminal
+* create custom data dir (to avoid usage of sudo and permissions): `mkdir -p ~/data/db`
+* run MongoDB on your machine (default settings)
+* Mac OS X: `mongod --dbpath ~/data/db`
 
 ## Run Eureka Server
 * open new terminal, go to *TRADING_OFFICE_DIRECTORY*
