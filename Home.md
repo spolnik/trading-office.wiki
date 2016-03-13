@@ -1,10 +1,11 @@
-# This guide provides information for running Trading Office on your machine
+# Running Trading Office on your machine
 
 ## Before starting
 * [Install JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Install git
 * [Install RabbitMQ](https://www.rabbitmq.com/download.html)
 * [Install Mongodb](https://docs.mongodb.org/manual/administration/install-community/)
+* Prepare directory where you will clone all repositories, and run below from it. We will refer to it as *TRADING_OFFICE_DIRECTORY*
 * Clone repositories (you can paste it to terminal, it will clone all repo to your current dir):
 ```
 git clone https://github.com/spolnik/trading-office-allocation-message-receiver.git 
@@ -18,11 +19,17 @@ git clone https://github.com/spolnik/trading-office.git
 ```
 
 ## Run Eureka Server
+* go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-eureka-server`
-* `./gradlew clean check`
 * `./gradlew bootRun`
-* you can verify if eureka server works correctly by going to [http://localhost:5000](http://localhost:5000)
+* you can verify if service works correctly by going to [http://localhost:5000](http://localhost:5000)
 
 ## Run Market Data Service
+* go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office-market-data-service`
+* `./gradlew bootRun`
+* you can verify if service works correctly by going to [http://localhost:9004](http://localhost:9004)
+
+## Run Counterparty Service
 
 TODO
