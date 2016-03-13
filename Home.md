@@ -50,4 +50,11 @@ git clone https://github.com/spolnik/trading-office.git
 * you can verify if service works correctly by going to [http://localhost:9008/health](http://localhost:9008/health)
 * you should be able to find COUNTERPARTY-SERVICE on eureka server [http://localhost:5000](http://localhost:5000)
 
+## Run Allocation Message Receiver
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office-allocation-message-receiver`
+* `./gradlew bootRun`
+* you can verify if service works correctly by going to [http://localhost:9001/health](http://localhost:9001/health)
+* you should be able to find ALLOCATION-MESSAGE-RECEIVER on eureka server [http://localhost:5000](http://localhost:5000)
+
 TODO
