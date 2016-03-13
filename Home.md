@@ -15,6 +15,7 @@ git clone https://github.com/spolnik/trading-office-market-data-service.git
 git clone https://github.com/spolnik/trading-office-confirmation-service.git 
 git clone https://github.com/spolnik/trading-office-counterparty-service.git 
 git clone https://github.com/spolnik/trading-office-eureka-server.git 
+git clone https://github.com/spolnik/trading-office-api-gateway.git
 git clone https://github.com/spolnik/trading-office.git
 ```
 
@@ -76,5 +77,12 @@ git clone https://github.com/spolnik/trading-office.git
 * `./gradlew bootRun`
 * you can verify if service works correctly by going to [http://localhost:9003/health](http://localhost:9003/health)
 * you should be able to find CONFIRMATION-SERVICE on eureka server [http://localhost:5000](http://localhost:5000)
+
+## Run API Gateway
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office-api-gateway`
+* `./gradlew bootRun`
+* you can verify if service works correctly by going to [http://localhost:5001/health](http://localhost:5001/health)
+* you should be able to find API-GATEWAY on eureka server [http://localhost:5000](http://localhost:5000)
 
 TODO
