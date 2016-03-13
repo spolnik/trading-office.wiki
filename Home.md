@@ -28,7 +28,7 @@ git clone https://github.com/spolnik/trading-office.git
 * go to *TRADING_OFFICE_DIRECTORY*
 * `cd trading-office-market-data-service`
 * `./gradlew bootRun`
-* you can verify if service works correctly by going to [http://localhost:9004](http://localhost:9004)
+* you can verify if service works correctly by going to [http://localhost:9004/health](http://localhost:9004/health)
 
 ## Run Counterparty Service
 
