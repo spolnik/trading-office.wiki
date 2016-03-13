@@ -70,4 +70,11 @@ git clone https://github.com/spolnik/trading-office.git
 * you can verify if service works correctly by going to [http://localhost:9002/health](http://localhost:9002/health)
 * you can now verify rabbitmq connections (should be 3) on web console [http://localhost:15672](http://localhost:15672)
 
+## Run Confirmation Service
+* open new terminal, go to *TRADING_OFFICE_DIRECTORY*
+* `cd trading-office-confirmation-service`
+* `./gradlew bootRun`
+* you can verify if service works correctly by going to [http://localhost:9003/health](http://localhost:9003/health)
+* you should be able to find CONFIRMATION-SERVICE on eureka server [http://localhost:5000](http://localhost:5000)
+
 TODO
