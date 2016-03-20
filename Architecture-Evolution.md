@@ -1,7 +1,7 @@
-# [Active MQ, Simple|https://github.com/spolnik/trading-office/blob/40a27252c25d2050289c19675261e598236ac5d9/design/component_diagram.png]
-# [Active MQ, Extended|https://github.com/spolnik/trading-office/blob/3ad4b09ad24386bbd803e23d83c6cc396c31165c/design/component_diagram.png]
-# [Active MQ, Merge of services|https://github.com/spolnik/trading-office/blob/e03c80d71800e1d905442433034eef26203bbcc1/design/component_diagram.png]
-# [Rabbit MQ, Simple|https://github.com/spolnik/trading-office/blob/a0238ea34e5c2d3f7571a6a26e0be54cf3f60795/design/component_diagram.png]
-# [Rabbit MQ, Eureka|https://github.com/spolnik/trading-office/blob/fe96f111754fc0089ea60e27d07fe3d1f6b0cc07/design/component_diagram.png]
-# [Rabbit MQ, Eureka, API Gateway|https://github.com/spolnik/trading-office/blob/acabe4d3286b47759fc04c846fabff9b52f2ba82/design/component_diagram.png]
-# [Rabbit MQ, Eureka, API Gateway, MongoDB|https://github.com/spolnik/trading-office/blob/c108594887db9fa520c4623ad8374664a9e425a8/design/component_diagram.png]
+1. [Active MQ, Simple](https://github.com/spolnik/trading-office/blob/40a27252c25d2050289c19675261e598236ac5d9/design/component_diagram.png)
+1. [Active MQ, Extended](https://github.com/spolnik/trading-office/blob/3ad4b09ad24386bbd803e23d83c6cc396c31165c/design/component_diagram.png)
+1. [Active MQ, Merge of services](https://github.com/spolnik/trading-office/blob/e03c80d71800e1d905442433034eef26203bbcc1/design/component_diagram.png)
+1. [Rabbit MQ, Simple](https://github.com/spolnik/trading-office/blob/a0238ea34e5c2d3f7571a6a26e0be54cf3f60795/design/component_diagram.png)
+1. [Rabbit MQ, Eureka](https://github.com/spolnik/trading-office/blob/fe96f111754fc0089ea60e27d07fe3d1f6b0cc07/design/component_diagram.png)
+1. [Rabbit MQ, Eureka, API Gateway](https://github.com/spolnik/trading-office/blob/acabe4d3286b47759fc04c846fabff9b52f2ba82/design/component_diagram.png)
+1. [Rabbit MQ, Eureka, API Gateway, MongoDB](https://github.com/spolnik/trading-office/blob/c108594887db9fa520c4623ad8374664a9e425a8/design/component_diagram.png)
