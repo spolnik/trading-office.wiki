@@ -23,3 +23,7 @@ Follow [Deploying Spring Boot Apps To Heroku](https://devcenter.heroku.com/artic
 <symbol>UBS</symbol>
 </trade>
 ```
+
+* Team B - it consumes json message from previous service - then it enriches it with additional parameters from [Markit on demand](http://dev.markitondemand.com/MODApis/) - it should download company name and exchange using Company Lookup API. Finally, it should extend received json message with company name and exchange and send it to the final destination - service build by Team C
+
+* Team C - it builds destination service, which will be storing messages via REST API to the file, and allowing to query for a data through other Rest API endpoints
