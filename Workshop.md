@@ -14,6 +14,7 @@
 ## Set up Heroku & Spring Boot
 
 Follow [Deploying Spring Boot Apps To Heroku](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku) - make sure you can deploy app to spring boot.
+- skip Connecting to a database chapter, and all till the end. We mainly care about spring boot app being deployed successfully to heroku
 
 ## Starting - dividing teams into three groups
 
