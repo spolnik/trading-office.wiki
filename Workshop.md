@@ -1,8 +1,25 @@
-# Teams
+## Required knowledge
+
+* Java 8
+* Basics of using Spring Boot
+* Java IDE installed
+* access to maven repository (internet access)
+* Gradle knowledge is useful (but we can stick with Maven)
+
+## Teams
 
 * Everyone finds a pair, or group of 3 people
 * We will be doing development in pairs or small teams, making sure that we switch keyboard every 20 minutes.
 
-# Set up Heroku & Spring Boot
+## Set up Heroku & Spring Boot
 
 Follow [Deploying Spring Boot Apps To Heroku](https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku) - make sure you can deploy app to spring boot.
+
+## Starting - dividing teams into three groups
+
+* Team A - builds service which will accept XML Trade (simplified, see below) via REST API. It should process it to JSON, and send to the Team B service. Additionally, it should expose client app (UI or console), which will upload chosen XML message
+```
+<trade>
+<symbol>UBS</symbol>
+</trade>
+```
